@@ -1,0 +1,5 @@
+streamlit
+streamlit-gps-location
+pandas
+reportlab
+Pillow
